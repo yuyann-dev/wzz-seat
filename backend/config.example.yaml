@@ -1,0 +1,23 @@
+# ===== 自习室远程选座助手 · 配置模板 =====
+# 复制为 config.yaml；敏感凭证放 backend/private/，不进 Git。
+
+server:
+  host: "127.0.0.1"
+  port: 8790
+
+# 上游平台接口（抓包 HAR 后填入；骨架阶段留空，走 mock）
+upstream:
+  base_url: ""            # 例: https://api.xxx.com
+  # token / UA 存 private/credentials.json，不写在这里
+
+# 站点访问控制
+auth:
+  # 口令哈希在首次设置后写入 private/auth.json；此处不存明文
+  # 单人使用，首次打开页面引导自行设置
+  min_length: 6
+
+# 骨架阶段：true 时后端返回内置 mock 数据，不请求上游；联调通过后改 false
+mock: true
+
+# 站点展示名
+site_name: "自习室选座助手"

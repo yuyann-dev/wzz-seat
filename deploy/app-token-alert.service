@@ -1,0 +1,10 @@
+[Unit]
+Description=Seat assistant token expiry alert (oneshot)
+After=network.target
+
+[Service]
+Type=oneshot
+User=appuser
+Group=appuser
+WorkingDirectory=/opt/<app-dir>/backend
+ExecStart=/opt/<app-dir>/venv/bin/python /opt/<app-dir>/backend/tools/token_alert.py

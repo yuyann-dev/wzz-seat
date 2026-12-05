@@ -1,0 +1,19 @@
+# 凭证与私有数据（绝不进 Git）
+backend/private/
+*.har
+*.env
+.env.*
+backend/config.yaml
+
+# 内部联调进展记录（含真实订单 / 卡号 / 联系方式，不公开）
+docs/STATUS.md
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# 运行时
+*.log
+*.flag
